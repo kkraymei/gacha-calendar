@@ -45,4 +45,4 @@ Settings, personal marks and caches are stored in the system application-data fo
 
 ## 许可证 / License
 
-[MIT](LICENSE)
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)
